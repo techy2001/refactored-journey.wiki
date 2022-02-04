@@ -10,7 +10,7 @@ Ping is used to send a small packet of data to the selected IP Address, keeping 
 
 IFConfig is used instead on Linux.
 
-IPConfig/IFConfig is used to find the current devices IP Addresses, as well as some information about the network.
+IPConfig is used to find the current devices IP Addresses, as well as some information about the network.
 
 Local IP Addresses start with either: 192, 10, or 172.
 
