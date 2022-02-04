@@ -16,7 +16,7 @@
 
 ***
 
-### Physical
+### Physical (Bits)
 
 **Device**
 
@@ -28,7 +28,7 @@ The Network Interface Card houses the Ethernet port(s). Every Network Interface 
 
 ***
 
-### Data Link
+### Data Link (Frames)
 
 **Patch Panel**
 
@@ -41,3 +41,23 @@ A Switch takes all of the Ethernet connections and connects them together as a L
 **Router**
 
 A Router takes connections to the switches and allows communication to other Routers, allowing multiple local networks to communicate with each other.
+
+***
+
+### Network (Packets)
+
+***
+
+### Transport
+
+***
+
+### Session
+
+***
+
+### Presentation
+
+***
+
+### Application (User Data)
