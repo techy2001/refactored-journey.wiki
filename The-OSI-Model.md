@@ -12,7 +12,7 @@
 
 ## **Device Connections**
 
-# Physical
+### Physical
 
 **Desktop**
 
