@@ -12,6 +12,8 @@
 
 ## **Device Connections**
 
+# Physical
+
 **Desktop**
 
 The starting point, a normal desktop.
