@@ -1,6 +1,6 @@
 # The OSI Model
 
-| Model Layer  | Purpose                                                                              |
+| Layer        | Purpose                                                                              |
 |--------------|--------------------------------------------------------------------------------------|
 | Application  | To allow access to network resources.                                                |
 | Presentation | To translate, encrypt, and compress data.                                            |
