@@ -31,3 +31,7 @@ A Patch Panel is used to organize connected Ethernet cables acting as an interme
 **Switch**
 
 A Switch takes all of the Ethernet connections and connects them together as a Local Area Network (LAN) allowing all connected devices to communicate with each other.
+
+**Router**
+
+A Router takes connections to the switches and allows communication to other Routers, allowing multiple local networks to communicate with each other.
