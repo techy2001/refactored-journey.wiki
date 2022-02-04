@@ -14,6 +14,8 @@
 
 ## **Device Connections**
 
+***
+
 ### Physical
 
 **Device**
@@ -23,6 +25,8 @@ An individual device on the network. This can be anything from a Desktop compute
 **Network Interface Card (NIC)**
 
 The Network Interface Card houses the Ethernet port(s). Every Network Interface Card has it's own unique MAC Address which no other NIC has. Connects with Ethernet into a wall jack which later connects to a patch panel.
+
+***
 
 ### Data Link
 
