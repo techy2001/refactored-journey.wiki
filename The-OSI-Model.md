@@ -16,13 +16,13 @@
 
 ### Physical
 
-**Desktop**
+**Device**
 
-The starting point, a normal desktop.
+An individual device on the network. This can be anything from a Desktop computer to a Printer or Photocopier.
 
 **Network Interface Card (NIC)**
 
-The Network Interface Card houses the Ethernet port(s). Every Network Interface Card has it's own unique MAC Address which no other NIC has.
+The Network Interface Card houses the Ethernet port(s). Every Network Interface Card has it's own unique MAC Address which no other NIC has. Connects with Ethernet into a wall jack which later connects to a patch panel.
 
 ### Data Link
 
@@ -32,7 +32,7 @@ A Patch Panel is used to organize connected Ethernet cables acting as an interme
 
 **Switch**
 
-A Switch takes all of the Ethernet connections and connects them together as a Local Area Network (LAN) allowing all connected devices to communicate with each other.
+A Switch takes all of the Ethernet connections and connects them together as a Local Area Network (LAN) allowing all connected devices to communicate with each other. Manages packets to and from network devices.
 
 **Router**
 
