@@ -1,4 +1,6 @@
-| OSI Model    | Purpose                                                                              |
+# The OSI Model
+
+| Model Layer  | Purpose                                                                              |
 |--------------|--------------------------------------------------------------------------------------|
 | Application  | To allow access to network resources.                                                |
 | Presentation | To translate, encrypt, and compress data.                                            |
@@ -8,7 +10,7 @@
 | Data Link    | To organize bits into frames; to provide hop-to-hop delivery.                        |
 | Physical     | To transmit bits over a medium: to provide mechanical and electrical specifications. |
 
-__**Device Connections**__
+## **Device Connections**
 
 **Desktop**
 
