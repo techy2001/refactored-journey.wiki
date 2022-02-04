@@ -21,3 +21,13 @@ The starting point, a normal desktop.
 **Network Interface Card (NIC)**
 
 The Network Interface Card houses the Ethernet port(s). Every Network Interface Card has it's own unique MAC Address which no other NIC has.
+
+### Data Link
+
+**Patch Panel**
+
+A Patch Panel is used to organize connected Ethernet cables acting as an intermediary.
+
+**Switch**
+
+A Switch takes all of the Ethernet connections and connects them together as a Local Area Network (LAN) allowing all connected devices to communicate with each other.
