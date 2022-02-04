@@ -10,6 +10,6 @@ Ping is used to send a small packet of data to the selected IP Address, keeping 
 
 IPConfig/IFConfig is used to find the current devices IP Addresses, as well as some information about the network.
 
-Local IP Addresses start with either: 192, 10 or 172.
+Local IP Addresses start with either: 192, 10, or 172.
 
 ![](https://github.com/techy2001/refactored-journey/raw/main/Assets/Images/Commands/ipconfig.PNG)
