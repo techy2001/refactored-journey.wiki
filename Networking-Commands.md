@@ -8,7 +8,7 @@ This is used to test if a device is active on the network, giving an error if no
 
 It will keep track of the packets sent, received and the amount of packet loss.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/Assets/Images/Commands/ping.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/commands/ping.PNG)
 
 ### IPConfig
 
@@ -18,4 +18,4 @@ IPConfig is used to find the current devices IP Addresses, as well as some infor
 
 Local IP Addresses start with either: 192, 10, or 172.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/Assets/Images/Commands/ipconfig.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/commands/ipconfig.PNG)
