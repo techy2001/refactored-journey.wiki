@@ -10,7 +10,7 @@
 | Data Link    | To organize bits into frames; to provide hop-to-hop delivery.                        |
 | Physical     | To transmit bits over a medium: to provide mechanical and electrical specifications. |
 
-![](https://github.com/techy2001/refactored-journey/raw/main/Assets/Images/networkdiagram.png)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/networkdiagram.png)
 
 ## **Device Connections**
 
