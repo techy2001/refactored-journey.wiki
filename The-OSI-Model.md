@@ -9,7 +9,11 @@
 | Physical     | To transmit bits over a medium: to provide mechanical and electrical specifications. |
 
 **Device Connections**
+
 Desktop
+
 The starting point, a normal desktop.
+
 Network Interface Card (NIC)
+
 The Network Interface Card houses the Ethernet port(s). Every Network Interface Card has it's own unique MAC Address which no other NIC has.
