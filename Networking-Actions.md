@@ -28,4 +28,6 @@ Found in Network & Internet Settings, in Change adapter options.
 
 Allows you to change the settings on each network adapter, including changing the IP.
 
+IP is normally assigned to the device by a DHCP server.
+
 ![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipchange.PNG)
