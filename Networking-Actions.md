@@ -19,3 +19,13 @@ IPConfig is used to find the current devices IP Addresses, as well as some infor
 Local IP Addresses start with either: 192, 10, or 172.
 
 ![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/commands/ipconfig.PNG)
+
+# Tools
+
+### Ethernet Properties (Windows)
+
+Found in Network & Internet Settings, in Change adapter options.
+
+Allows you to change the settings on each network adapter, including changing the IP.
+
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipchange.PNG)
