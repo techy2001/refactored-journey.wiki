@@ -2,6 +2,22 @@
 
 ## Horizontal Cabling
 
+Horizontal cabling is used in smaller scale environments, such as in a specific lab.
+
+These environments are typically the size of a LAN network.
+
+### CAT
+
+CAT cables come in multiple forms.
+
+There are multiple iterations of CAT, such as CAT5 and CAT6.
+
+They also come in Solid and Stranded forms:
+
+Stranded cables are the form used most often, such as Ethernet cables used to connect computers to the wall or to the router.
+
+Solid cables are used behind the wall panels, these are solid and cannot be bent easily.
+
 ### CAT5
 
 <u>**Advantages:**</u>
@@ -29,6 +45,10 @@
 **Cost** - 10% to 20% more expensive than CAT5.
 
 ## Vertical Cabling
+
+Vertical cabling is done on a larger scale, such as across an entire building.
+
+This is typically what is used in corporations or colleges.
 
 ### Fiber-Optic
 
