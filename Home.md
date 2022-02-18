@@ -9,3 +9,5 @@ The TCP/IP Model
 ### Practical Networking
 
 [Networking Commands](https://github.com/techy2001/refactored-journey/wiki/Networking-Commands)
+
+[Cables](https://github.com/techy2001/refactored-journey/wiki/Cables)
