@@ -16,7 +16,6 @@
 
 **Interference** - Cat 5 is very sensitive to interference, and can be a victim of cross-talk. Many sources can interfere such as microwaves or wireless signals.
 
-
 ### CAT6
 
 <u>**Advantages:**</u>
