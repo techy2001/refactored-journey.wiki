@@ -50,6 +50,7 @@ Vertical cabling is done on a larger scale, such as across an entire building.
 
 This is typically what is used in corporations or colleges.
 
+<br></br>
 ### Fiber-Optic
 
 <u>**Advantages:**</u>
@@ -58,12 +59,23 @@ This is typically what is used in corporations or colleges.
 
 **Security** - Fiber-Optic cables cannot be tapped like electricity based cables can.
 
-**Distance** - Fiber-Optic cabling can transfer much longer distances before losing data integrity.
+**Interference Immunity** - Fiber-Optic cables cannot be influenced by most outside interference sources.
+
+**Distance** - Fiber-Optic cabling can transfer much longer distances before losing data integrity, suffering less attenuation.
+
+**Size/Weight** - Fiber-Optic cables are small in size and lighter in weight than copper cables.
 
 <u>**Disadvantages:**</u>
 
 **Cost** - The cost of these cables is much higher than other cable options.
 
-**Fragility** - It is much easier to damage a fiber-optic cable due to it's usage of glass.
+
+
+
+
+
+
+
+
 
 
