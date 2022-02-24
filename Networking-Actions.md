@@ -20,6 +20,10 @@ Local IP Addresses start with either: 192, 10, or 172.
 
 ![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/commands/ipconfig.PNG)
 
+### arp
+
+arp is used to display and/or modify the Address Resolution Protocol (arp) cache.
+
 # Tools
 
 ### Ethernet Properties (Windows)
