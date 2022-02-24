@@ -1,5 +1,25 @@
 # Cables
 
+## Cable Types
+
+There are many types of cables but the vast majority of networks use one of three:
+* Coaxial
+* Twisted Pair (Shielded or Unshielded)
+* Fibre-Optic
+
+### Twisted Pair
+
+The most common modern form of cable, features multiple pairs of copper wire twisted around each other.  
+This twisting helps cancel out electrical noise and interference.  
+Cables can have issues with cross-talk, shielded cables use stronger jackets and wrap to help protect from cross-talk as well as an extra drain wire to remove some interference.
+
+### Fibre Optic Cable
+
+Carries data using pulses of light.  
+No electricity is used and as such no electrical interference can occur.  
+This also means data cannot be tapped or stolen.  
+Incredibly high speed high capacity.
+
 ## Horizontal Cabling
 
 Horizontal cabling is used in smaller scale environments, such as in a specific lab.
@@ -24,7 +44,7 @@ Solid cables are used behind the wall panels, these are solid and cannot be bent
 
 **Cost** - Cheapest of most modern cables, used incredibly often because of this.
 
-**Transfer Speeds** - Typically has more than enough speed for individual personal devices with a bandwidth of 100MHz.
+**Transfer Speeds** - Typically has more than enough speed for individual personal devices with a bandwidth of 100 MHz.
 
 <u>**Disadvantages:**</u>
 
@@ -36,7 +56,7 @@ Solid cables are used behind the wall panels, these are solid and cannot be bent
 
 <u>**Advantages:**</u>
 
-**Transfer Speeds** - Faster than Cat5, with bandwidth up to 250MHz.
+**Transfer Speeds** - Faster than CAT5, with bandwidth up to 250 MHz.
 
 <u>**Disadvantages:**</u>
 
@@ -48,34 +68,22 @@ Solid cables are used behind the wall panels, these are solid and cannot be bent
 
 Vertical cabling is done on a larger scale, such as across an entire building.
 
-This is typically what is used in corporations or colleges.
+This is typically what is used in corporations or colleges.  
 
-<br></br>
-### Fiber-Optic
+### Fibre-Optic
 
 <u>**Advantages:**</u>
 
-**Transfer Speed** - Fiber-Optic cables support incredibly high speeds.
+**Transfer Speed** - Fibre-Optic cables support incredibly high speeds.
 
-**Security** - Fiber-Optic cables cannot be tapped like electricity based cables can.
+**Security** - Fibre-Optic cables cannot be tapped like electricity based cables can.
 
-**Interference Immunity** - Fiber-Optic cables cannot be influenced by most outside interference sources.
+**Interference Immunity** - Fibre-Optic cables cannot be influenced by most outside interference sources.
 
-**Distance** - Fiber-Optic cabling can transfer much longer distances before losing data integrity, suffering less attenuation.
+**Distance** - Fibre-Optic cabling can transfer much longer distances before losing data integrity, suffering less attenuation.
 
-**Size/Weight** - Fiber-Optic cables are small in size and lighter in weight than copper cables.
+**Size/Weight** - Fibre-Optic cables are small in size and lighter in weight than copper cables.
 
 <u>**Disadvantages:**</u>
 
 **Cost** - The cost of these cables is much higher than other cable options.
-
-
-
-
-
-
-
-
-
-
-
