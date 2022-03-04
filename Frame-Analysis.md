@@ -19,3 +19,7 @@ Each frame features 7 segments, however only 4 of those are visible in Wireshark
 Only the Destination Address up to the Data will be visible in Wireshark.
 
 ![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/sharkframe.png)
+
+The Destination and Source Addresses are specifically the MAC Addresses of the destination and source network interface cards.
+
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/framedest.png)
