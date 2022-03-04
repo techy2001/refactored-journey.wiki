@@ -17,3 +17,5 @@ Each frame features 7 segments, however only 4 of those are visible in Wireshark
 | 7 Bytes  | 1 Byte         | 6 Bytes             | 6 Bytes        | 2 Bytes | 46-1500 Bytes | 4 Bytes              |
 
 Only the Destination Address up to the Data will be visible in Wireshark.
+
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/sharkframe.png)
