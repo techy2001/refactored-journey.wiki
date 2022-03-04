@@ -33,17 +33,17 @@ ARP is used to display and/or modify the Address Resolution Protocol (ARP) cache
 
 The command `arp -a` can be used to show the ARP table.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpa.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpa.png)
 
 #### Wipe the ARP cache
 
 The command `arp -d` can be used to wipe the ARP table.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpdfail.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpdfail.png)
 
 It requires admin permissions and does not give feedback when successful.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpd.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpd.png)
 
 
 # Tools
