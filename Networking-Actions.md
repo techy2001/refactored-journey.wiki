@@ -8,7 +8,7 @@ This is used to test if a device is active on the network, giving an error if no
 
 It will keep track of the packets sent, received and the amount of packet loss.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ping.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ping.png)
 
 ### IPConfig
 
@@ -18,7 +18,7 @@ It will keep track of the packets sent, received and the amount of packet loss.
 
 Local IP Addresses start with either: 192, 10, or 172.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipconfig.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipconfig.png)
 
 ### Get Netadapter (Powershell)
 
@@ -56,4 +56,4 @@ Allows you to change the settings on each network adapter, including changing th
 
 IP is normally assigned to the device by a DHCP server.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipchange.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipchange.png)
