@@ -8,7 +8,7 @@ This is used to test if a device is active on the network, giving an error if no
 
 It will keep track of the packets sent, received and the amount of packet loss.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/commands/ping.PNG)
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ping.PNG)
 
 ### IPConfig
 
@@ -18,17 +18,32 @@ ipconfig is used to find the current devices IP Addresses, as well as some infor
 
 Local IP Addresses start with either: 192, 10, or 172.
 
-![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/commands/ipconfig.PNG)
-
-### Arp
-
-arp is used to display and/or modify the Address Resolution Protocol (arp) cache.
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipconfig.PNG)
 
 ### Get Netadapter (Powershell)
 
 get-netadapter the network adapter properties.  
 get-netadapter | select * selects all available data.
 
+### ARP 
+
+ARP is used to display and/or modify the Address Resolution Protocol (ARP) cache.
+
+#### Display the ARP table
+
+The command `arp -a` can be used to show the ARP table.
+
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpa.PNG)
+
+#### Wipe the ARP cache
+
+The command `arp -d` can be used to wipe the ARP table.
+
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpdfail.PNG)
+
+It requires admin permissions and does not give feedback when successful.
+
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/arpd.PNG)
 
 
 # Tools
