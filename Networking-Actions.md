@@ -2,7 +2,7 @@
 
 ### Ping
 
-ping is used to send a small packet of data to the selected IP Address.
+`ping` is used to send a small packet of data to the selected IP Address.
 
 This is used to test if a device is active on the network, giving an error if not.
 
@@ -12,9 +12,9 @@ It will keep track of the packets sent, received and the amount of packet loss.
 
 ### IPConfig
 
-ifconfig is used instead on Linux.
+`ifconfig` is used instead on Linux.
 
-ipconfig is used to find the current devices IP Addresses, as well as some information about the network.
+`ipconfig` is used to find the current devices IP Addresses, as well as some information about the network.
 
 Local IP Addresses start with either: 192, 10, or 172.
 
@@ -22,8 +22,8 @@ Local IP Addresses start with either: 192, 10, or 172.
 
 ### Get Netadapter (Powershell)
 
-get-netadapter the network adapter properties.  
-get-netadapter | select * selects all available data.
+`get-netadapter` the network adapter properties.  
+`get-netadapter | select *` selects all available data.
 
 ### ARP 
 
