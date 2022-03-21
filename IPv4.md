@@ -56,3 +56,5 @@ The easiest solution to this issue is splitting the network into segments, in or
 This splitting of networks into smaller segments is called subnetting.
 
 Dividing a network address range of say 172.16.0.0/16 into two smaller subnets of 172.16.00/24 and 172.16.1.0/24 can halve the amount of broadcast interference that any devices on either network will need to deal with.
+
+Networks can be split by methods such as Location, Function or Device Type.
