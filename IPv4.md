@@ -40,3 +40,9 @@ Not usable as it's own IP address typically.
 | Class E | 240.0.0.0 to 255.0.0.0         |
 
 Wasted many IPv4 addresses, systems have moved on to classless addressing ignoring the class structure.
+
+### Assignment of IP Addresses
+
+The Internet Assigned Numbers Authority (IANA) manage and allocate IPv4 and IPv6 addresses to 5 Regional Internet Registries (RIRs)
+
+These companies sell IP Addresses to individuals and companies.
