@@ -46,3 +46,13 @@ Wasted many IPv4 addresses, systems have moved on to classless addressing ignori
 The Internet Assigned Numbers Authority (IANA) manage and allocate IPv4 and IPv6 addresses to 5 Regional Internet Registries (RIRs).
 
 These companies sell IP Addresses to individuals and companies.
+
+## Large Networks
+
+A problem with large broadcast domains is that so many broadcasts will lead to higher CPU load on all connected devices.
+
+The easiest solution to this issue is splitting the network into segments, in order to cap the amount of range any individual broadcast can have.
+
+This splitting of networks into smaller segments is called subnetting.
+
+Dividing a network address range of say 172.16.0.0/16 into two smaller subnets of 172.16.00/24 and 172.16.1.0/24 can halve the amount of broadcast interference that any devices on either network will need to deal with.
