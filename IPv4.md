@@ -43,6 +43,6 @@ Wasted many IPv4 addresses, systems have moved on to classless addressing ignori
 
 ### Assignment of IP Addresses
 
-The Internet Assigned Numbers Authority (IANA) manage and allocate IPv4 and IPv6 addresses to 5 Regional Internet Registries (RIRs)
+The Internet Assigned Numbers Authority (IANA) manage and allocate IPv4 and IPv6 addresses to 5 Regional Internet Registries (RIRs).
 
 These companies sell IP Addresses to individuals and companies.
