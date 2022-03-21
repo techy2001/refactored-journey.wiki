@@ -28,3 +28,15 @@ Used to check if TCP/IP is operational.
 Used by Windows DHCP when no DHCP servers are available. 169.254.0.1 to 169.254.255.254 /16
 
 Not usable as it's own IP address typically.
+
+### Legacy Classful Addressing
+
+| Class   | Address Range                  |
+|---------|--------------------------------|
+| Class A | 0.0.0.0 to 127.0.0.0       /8  |
+| Class B | 128.0.0.0 to 191.255.0.0   /16 |
+| Class C | 192.0.0.0 to 233.255.255.0 /24 |
+| Class D | 224.0.0.0 to 239.0.0.0         |
+| Class E | 240.0.0.0 to 255.0.0.0         |
+
+Wasted many IPv4 addresses, systems have moved on to classless addressing ignoring the class structure.
