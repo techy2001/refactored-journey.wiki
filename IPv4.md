@@ -78,3 +78,21 @@ The IPv4 header has a few characteristics:
 - The most important fields are the source and destination.
 
 ![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipv4header.png)
+
+IPv4 has three major limitations:
+
+- IPv4 address depletion - It is easy to run out of available addresses.
+- Lack of end-to-end connectivity - Private addressing and NAT were created to prevent running out of addresses, however this means that many private addresses need to route through fewer public addresses which can cause issues.
+- Increased network complexity - NAT and complex subnets lead to complicated networks which are hard to understand and require more systems to maintain their quantity. This creates higher network overhead.
+
+### IPv6
+
+IPv6 was designed by the Internet Engineering Task Force (IETF).
+
+It overcomes the main limitations of IPv4.
+
+The primary benefits include:
+
+- **Increased address space** - Due to being 128 bit addresses rather than 32 bits, IPv6 has a monumental number of addresses available.
+- **Improved packet handling** - The header is simpler with fewer fields.
+- **Eliminates the need for NAT** - Due to the obscene number of addresses, private networking is unneeded as every device can have it's own IP Address without any need for public and private addresses as every device can have it's own address on the planet without any overlap.
