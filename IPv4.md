@@ -58,3 +58,23 @@ This splitting of networks into smaller segments is called subnetting.
 Dividing a network address range of say 172.16.0.0/16 into two smaller subnets of 172.16.00/24 and 172.16.1.0/24 can halve the amount of broadcast interference that any devices on either network will need to deal with.
 
 Networks can be split by methods such as Location, Function or Device Type.
+
+#IP Packets
+
+The network header has many purposes:
+
+- It ensures the packet is sent in the correct way to the destination.
+- The information contained is used by all layer 3 devices that handle the packet.
+
+### IPv4 Packet Header
+
+IPv4 is the main communication protocol for the network layer.
+
+The IPv4 header has a few characteristics:
+
+- It is stored in binary.
+- It contains many fields of information.
+- The diagram is read left to right 4 bytes per line.
+- The most important fields are the source and destination.
+
+![](https://github.com/techy2001/refactored-journey/raw/main/assets/images/ipv4header.png)
