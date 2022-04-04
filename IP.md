@@ -99,3 +99,13 @@ The primary benefits include:
 - **Increased address space** - Due to being 128 bit addresses rather than 32 bits, IPv6 has a monumental number of addresses available.
 - **Improved packet handling** - The header is simpler with fewer fields.
 - **Eliminates the need for NAT** - Due to the obscene number of addresses, private networking is unneeded as every device can have it's own IP Address without any need for public and private addresses as every device can have it's own address on the planet without any overlap.
+
+| Function                 |                                                            |
+|--------------------------|------------------------------------------------------------|
+| Version                  | IPv4 0100 or IPv6 0110                                     |
+| Traffic Class            |                                                            |
+| Payload Length           |                                                            |
+| Next Header              | Indicates the type of data being transferred               |
+| Hop Limit                | The time to live of a packet, gets killed if it gets lost. |
+| Source IPv6 Address      | Source Address                                             |
+| Destination IPv6 Address | Destination Address                                        |
