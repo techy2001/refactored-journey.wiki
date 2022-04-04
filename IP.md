@@ -85,6 +85,9 @@ IPv4 has three major limitations:
 - Lack of end-to-end connectivity - Private addressing and NAT were created to prevent running out of addresses, however this means that many private addresses need to route through fewer public addresses which can cause issues.
 - Increased network complexity - NAT and complex subnets lead to complicated networks which are hard to understand and require more systems to maintain their quantity. This creates higher network overhead.
 
+#### NAT
+NAT is used to take all of the traffic coming from any private addresses and route this traffic into one public address.
+
 ### IPv6
 
 IPv6 was designed by the Internet Engineering Task Force (IETF).
