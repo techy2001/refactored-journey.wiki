@@ -1,3 +1,5 @@
+Sequence number increments by the number of bytes transmitted.
+
 ### TCP
 - Reliable
 - Awaits acknowledgements from receiver.
